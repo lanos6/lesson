@@ -1,0 +1,20 @@
+body{
+margin: 0;
+}
+
+.games{
+    display: flex;
+    justify-content: center;
+    border-radius: 12px;
+    background-color: lightseagreen;
+    gap: 16px;
+    align-items: center;
+    padding: 40px;
+    margin: 40px;
+}
+
+.game{background-color: lightblue;
+    padding: 19px;
+    border-radius: 12px;
+}
+
